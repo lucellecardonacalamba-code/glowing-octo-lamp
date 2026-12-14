@@ -1,0 +1,7 @@
+variable,location,date_time,measurement,unit,data_source,quality_status
+Temperature,Toronto,2026-01-01 12:00:00,-4.2,°C,WeatherCast Demonstration Archive,verified
+Rainfall,Toronto,2026-01-01 12:00:00,3.8,mm,WeatherCast Demonstration Archive,verified
+Relative humidity,Vancouver,2026-01-01 12:00:00,76,%,WeatherCast Demonstration Archive,verified
+Wind speed,Montreal,2026-01-01 12:00:00,18.5,km/h,WeatherCast Demonstration Archive,estimated
+Atmospheric pressure,Calgary,2026-01-01 12:00:00,1018.6,hPa,WeatherCast Demonstration Archive,verified
+Solar radiation,Ottawa,2026-01-01 12:00:00,124,W/m²,WeatherCast Demonstration Archive,pending
