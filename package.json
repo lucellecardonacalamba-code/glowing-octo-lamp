@@ -1,0 +1,19 @@
+{
+  "name": "weathercast-pro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.js && node --check netlify/functions/api.mjs && node --check scripts/migrate-mysql.mjs && node --check scripts/bootstrap-admin.mjs && node --check scripts/build.mjs",
+    "migrate:data": "node --env-file=.env scripts/migrate-mysql.mjs",
+    "bootstrap:admin": "node --env-file=.env scripts/bootstrap-admin.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "mysql2": "^3.14.4",
+    "pg": "^8.16.3",
+    "fflate": "^0.8.2",
+    "fast-xml-parser": "^5.3.3"
+  }
+}
